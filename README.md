@@ -1,1 +1,0 @@
-# .ghyda-basher
